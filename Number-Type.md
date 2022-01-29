@@ -12,7 +12,7 @@ Operations will evaluate in DOMA (Delimiter, Order, Multiplicatives, Additives) 
 
 ## Builtins
 
-### floor
+### floor(Number)
 
 You can round any Num down to the nearest integer with this syntax:
 

@@ -55,20 +55,3 @@ if (true) {
 
 print(foo);
 ```
-
-## Expressions
-
-Everything is an expression in Nala, including "statements" like assignment operations. Some expressions resolve 
-to the `Void` type though, which cannot be assigned.
-
-## Looping
-
-In order to loop conditionally, use the following syntax:
-
-```
-mut i = 0;
-wiles (i < 3) {
-    print(i);
-    i = i + 1;
-}
-```

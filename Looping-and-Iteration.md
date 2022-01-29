@@ -9,7 +9,7 @@ wiles (i < 3) {
 The `wiles` loop is Nala's narcissistic answer to what is usually termed `while` in other languages.
 
 ## for .. in
-Arrays can be looped over with `for .. in` syntax:
+Arrays can be iterated with `for .. in` syntax:
 
 ```
 const nums = [5, 4, 2, 8];

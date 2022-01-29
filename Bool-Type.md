@@ -8,7 +8,7 @@ const isLesser = 2 < 3;
 const isEqual = 2 == 2;
 ```
 
-The `<` and `>` operators are implemented for [[Number|Number Type]] types, and the `==` operator is implemented for all primitive types except [[Func|Func Type]]
+The `<` and `>` operators are implemented for [[Number|Number Type]] types, and the `==` operator is implemented for all primitive types except [[Func|Func Type]].
 
 The boolean literals `true` and `false` are also available.
 

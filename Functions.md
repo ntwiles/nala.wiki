@@ -1,5 +1,3 @@
-# Functions 
-
 Functions are declared and invoked in this way:
 
 ```

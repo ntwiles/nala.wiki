@@ -1,0 +1,1 @@
+Void is a primitive type which is not assignable or comparable. Void can be seen as the result of an assignment expression, or the return value of some functions.

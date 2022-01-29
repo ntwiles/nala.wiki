@@ -1,3 +1,4 @@
+## Declaring an Array
 Arrays are initialized with the following literal syntax:
 
 ```

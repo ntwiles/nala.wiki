@@ -18,36 +18,6 @@ const array = [1, 8, 3, 4];
 array[2] = 2;
 ```
 
-## Iterating Arrays
-
-Arrays can be looped over with `for .. in` syntax:
-
-```
-const nums = [5, 4, 2, 8];
-
-for num in nums {
-    print(num);
-}
-```
-
-### Breaking For Loops
-
-You can break out of (and return a value from) a `for` loop early with this syntax:
-
-```
-for num in nums {
-    if (num == 2) {
-        break(i);
-    }
-
-    i = i + 1;
-}
-```
-
-Because this enables the `for` loop to return values of multiple types (one of which is `Void`), 
-the evaluated value of the `for` block cannot be captured and assigned. Instead, this feature
-should be used to return from any parent block.
-
 ## Get Array Length
 
 You can get the number of items currently in an array with this syntax:

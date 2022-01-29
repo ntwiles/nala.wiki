@@ -9,9 +9,6 @@ wiles (i < 3) {
 The `wiles` loop is Nala's narcissistic answer to what is usually termed `while` in other languages.
 
 ## for .. in
-
-## Iterating Arrays
-
 Arrays can be looped over with `for .. in` syntax:
 
 ```

@@ -18,7 +18,18 @@ const array = [1, 8, 3, 4];
 array[2] = 2;
 ```
 
-## Get Array Length
+## Array Types
+Arrays can contain elements of only a single type. When type cannot be inferred, the type of an array can be given with the syntax `Array<ElemType>` e.g.
+
+```
+func indexOf(haystack: Array<String>, needle: String) {
+   ...snip...
+}
+```
+
+## Builtins
+
+### len(Array)
 
 You can get the number of items currently in an array with this syntax:
 
@@ -27,7 +38,7 @@ const nums = [5, 4, 2, 8];
 const length = len(nums);
 ```
 
-## Array Slices
+### slice(Array, Num, Num)
 
 You can retrieve a portion of an array with `slice()`. The function takes three args; the first is the input array, the second is the starting index of the slice, and the third is the exclusive ending index.
 

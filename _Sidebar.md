@@ -1,7 +1,9 @@
-This is a custom sidebar.
+Nala Documentation
+* [[Home]]
 * Basics
   * [[Console IO]]
   * [[Looping and Iteration]]
+  * [[Variables]]
 * Primitive Types
   * [[Array|Array Type]]
   * [[Bool|Bool Type]]

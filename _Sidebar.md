@@ -1,5 +1,6 @@
 This is a custom sidebar.
 * Basics
+  * [[Console IO]]
   * [[Looping and Iteration]]
 * Primitive Types
   * [[Array|Array Type]]

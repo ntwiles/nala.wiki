@@ -1,5 +1,6 @@
 Nala Documentation
-* [[Home]]
+* Navigation
+  * [[Nala Home|Home]]
 * Basics
   * [[Console IO]]
   * [[Looping and Iteration]]

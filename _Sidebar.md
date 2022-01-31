@@ -10,5 +10,6 @@ Nala Documentation
   * [[Func|Func Type]]
   * [[Number|Number Type]]
   * [[String|String Type]]
+  * [[Void|Void Type]]
 * Type Constructors
   * [[Enum|Enum Type Constructor]]

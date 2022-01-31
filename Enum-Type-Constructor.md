@@ -7,7 +7,7 @@ enum Result {
 }
 ```
 
-A value can be declared be of a particular variant with this syntax:
+A value can be declared to be of a particular variant with this syntax:
 
 ```
 const myResult = Result::Good;

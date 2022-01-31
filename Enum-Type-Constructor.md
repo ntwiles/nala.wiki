@@ -1,4 +1,4 @@
-The `enum` keyword allows you to declare a type whose values can be one of any number of variants.
+The `enum` keyword allows you to construct a type whose values can be one of any number of variants.
 
 ```
 enum Result {

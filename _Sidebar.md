@@ -1,5 +1,6 @@
 This is a custom sidebar.
-
+* Basics
+  * [[Looping and Iteration]]
 * Primitive Types
   * [[Array|Array Type]]
   * [[Bool|Bool Type]]

@@ -1,4 +1,5 @@
 This is a custom sidebar.
 
-- Types
--- [[Array|Array Type]]
+* Types
+** [[Array|Array Type]]
+

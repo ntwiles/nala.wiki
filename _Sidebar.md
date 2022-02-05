@@ -14,7 +14,7 @@ Nala Documentation
   * [[String|String Type]]
   * [[Void|Void Type]]
 * Interfaces
-  *.[[ICompare]]
+  * [[ICompare]]
   * [[IEqual]]
   * [[IPrint]]
 * Type Constructors

@@ -13,5 +13,9 @@ Nala Documentation
   * [[Number|Number Type]]
   * [[String|String Type]]
   * [[Void|Void Type]]
+* Interfaces
+  *.[[ICompare]]
+  * [[IEqual]]
+  * [[IPrint]]
 * Type Constructors
   * [[Enum|Enum Type Constructor]]

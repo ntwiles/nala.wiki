@@ -13,3 +13,4 @@ to the [[Void|Void Type]] type though, which cannot be assigned.
 * [[Number|Number Type]]
 * [[String|String Type]]
 * [[Void|Void Type]]
+* [[Reference|Reference Type]]

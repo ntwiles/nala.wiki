@@ -13,6 +13,7 @@ Nala Documentation
   * [[Number|Number Type]]
   * [[String|String Type]]
   * [[Void|Void Type]]
+  * [[Reference|Reference Type]]
 * Interfaces
   * [[ICompare]]
   * [[IEqual]]

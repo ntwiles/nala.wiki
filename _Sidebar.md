@@ -14,6 +14,8 @@ Nala Documentation
   * [[String|String Type]]
   * [[Void|Void Type]]
   * [[Reference|Reference Type]]
+* Builtins
+ * [[Request]]
 * Interfaces
   * [[ICompare]]
   * [[IEqual]]

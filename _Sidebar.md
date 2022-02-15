@@ -6,7 +6,7 @@ Nala Documentation
   * [[Console IO]]
   * [[Looping and Iteration]]
   * [[Variables]]
-  * [[Reference and Value Types]]
+  * [[Reference & Value Types]]
 * Primitive Types
   * [[Array|Array Type]]
   * [[Bool|Bool Type]]

@@ -1,4 +1,4 @@
-Arrays are a [[reference type|Reference & Value Types]] which hold an ordered collection of values.
+Arrays are a [[reference type|Reference and Value Types]] which hold an ordered collection of values.
 
 ## Declaring an Array
 Arrays are initialized with the following literal syntax:

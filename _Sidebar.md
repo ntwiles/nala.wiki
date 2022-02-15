@@ -13,7 +13,7 @@ Nala Documentation
   * [[Number|Number Type]]
   * [[String|String Type]]
   * [[Void|Void Type]]
-  * [[Reference|Reference Type]]
+  * [[Object|Object Type]]
 * Builtins
   * [[Request]]
 * Interfaces

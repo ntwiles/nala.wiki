@@ -15,7 +15,7 @@ Nala Documentation
   * [[String|String Type]]
   * [[Void|Void Type]]
 * Nestable Types
-  * [[Array<T> |Array Type]]
+  * [[Array|Array Type]]
   * [[Func<T, U>|Func Type]]
 * Builtins
   * [[Request]]

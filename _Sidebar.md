@@ -12,9 +12,10 @@ Nala Documentation
   * [[Bool|Bool Type]]
   * [[Func|Func Type]]
   * [[Number|Number Type]]
+  * [[Object|Object Type]]
+  * [[Pattern|Pattern Type]]
   * [[String|String Type]]
   * [[Void|Void Type]]
-  * [[Object|Object Type]]
 * Builtins
   * [[Request]]
 * Interfaces

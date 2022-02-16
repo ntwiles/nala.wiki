@@ -16,7 +16,7 @@ Nala Documentation
   * [[Void|Void Type]]
 * Nestable Types
   * [[Array|Array Type]]
-  * [[Func<T, U>|Func Type]]
+  * [[Func|Func Type]]
 * Builtins
   * [[Request]]
 * Interfaces

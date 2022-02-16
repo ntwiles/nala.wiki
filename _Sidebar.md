@@ -7,15 +7,16 @@ Nala Documentation
   * [[Looping and Iteration]]
   * [[Variables]]
   * [[Reference/Value Types|Reference and Value Types]]
-* Primitive Types
-  * [[Array|Array Type]]
+* Flat Types
   * [[Bool|Bool Type]]
-  * [[Func|Func Type]]
   * [[Number|Number Type]]
   * [[Object|Object Type]]
   * [[Pattern|Pattern Type]]
   * [[String|String Type]]
   * [[Void|Void Type]]
+* Nestable Types
+  * [[Array<T>|Array Type]]
+  * [[Func<T, U>|Func Type]]
 * Builtins
   * [[Request]]
 * Interfaces

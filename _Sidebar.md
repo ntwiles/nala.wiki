@@ -13,7 +13,6 @@ Nala Documentation
     * [[Bool|Bool Type]]
     * [[Number|Number Type]]
     * [[Object|Object Type]]
-    * [[Pattern|Pattern Type]]
     * [[String|String Type]]
     * [[Void|Void Type]]
   * Nested

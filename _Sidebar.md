@@ -4,6 +4,7 @@ Nala Documentation
   * [[Home|Home]]
 * Basics
   * [[Console IO]]
+  * [[Conditional Branching]]
   * [[Looping and Iteration]]
   * [[Variables]]
   * [[Reference/Value Types|Reference and Value Types]]

@@ -23,13 +23,13 @@ func functionWithSideEffects(): String {
    'Value we do not need';
 }
 
-// This function will return the value `'Value we do not need'`.
+// This function will return the value: 'Value we do not need'.
 func exampleB(): String {
    functionWithSideEffects()
    8;
 }
 
-// This function will return the value `8`.
+// This function will return the value: 8.
 func exampleB(): Number {
    void functionWithSideEffects()
    8;

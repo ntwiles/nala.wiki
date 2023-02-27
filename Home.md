@@ -28,6 +28,3 @@ func exampleFunction(): Number {
    8;
 }
 ```
-
-A value is "captured" most
-

@@ -1,4 +1,6 @@
-The builtin `http` function allows users to make blocking web requests.
+The builtin `http` function allows users to make blocking web requests. 
+
+NOTE: This feature is not yet completed.
 
 ### Parameters:
 - Options:

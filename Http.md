@@ -25,7 +25,7 @@ NOTE: This feature is not yet completed.
 }
 ```
 
-### Examples:
+### Examples
 ```
 struct User {
     name: String,

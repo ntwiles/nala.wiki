@@ -20,4 +20,5 @@ A non-`Void` value is considered "captured" when it is converted to a `Void` val
 Sometimes however we will explicitly want to capture a non-Void value so that we do not return before we're ready. For those uncommon situations, the builtin [[void function|Void Builtin]] has been supplied as a convenience.
 
 #### Returning early
-(Note: This is subject to change) For cases where we want to end function execution and return early, the `break` keyword is provided. 
+_(Note: This is subject to change) _
+For cases where we want to end function execution and return early, the `break` keyword is provided. 

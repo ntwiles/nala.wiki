@@ -1,4 +1,5 @@
 ### Overview
+Do nothing with the argument provided and return `Void`.
 
 ### Parameters
 - `_: Any`

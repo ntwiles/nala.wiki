@@ -17,9 +17,9 @@ NOTE: This feature is not yet completed.
     }
     ```
 
-### Return Value (`HttpResult`)
+### Return Value
 ```
-{
+struct HttpResult {
     statusCode: String,
     body: Unknown
 }

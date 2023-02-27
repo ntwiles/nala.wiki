@@ -19,10 +19,12 @@ Nala Documentation
   * [[Enums|Enum Types]]
   * [[Structs|Struct Types]]
 * Builtins
+  * [[Floor]]
   * [[Http]]
   * [[Len]]
   * [[Print]]
   * [[Read]]
   * [[Readnum]]
   * [[Slice]]
+
 

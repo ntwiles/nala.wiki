@@ -13,4 +13,3 @@ to values of type [[Void|Void Type]] though, which cannot be assigned.
 * [[Number|Number Type]]
 * [[String|String Type]]
 * [[Void|Void Type]]
-* [[Object|Object Type]]

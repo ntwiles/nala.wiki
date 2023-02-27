@@ -10,7 +10,7 @@ NOTE: This feature is not yet completed.
 ### Parameters
 - `options: HttpOptions`
     ```
-    {
+    struct HttpOptions {
         body: Unknown,
         method: String, 
         url: String,

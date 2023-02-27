@@ -1,16 +1,24 @@
-The builtin `http` function allows users to make blocking web requests. 
+Allows users to make blocking web requests. 
 
 NOTE: This feature is not yet completed.
 
-### Parameters:
+### Parameters
 - Options:
     ```
     {
-        body: Any,
+        body: Unknown,
         method: String, 
         url: String,
     }
     ```
+
+### Returns
+```
+{
+    statusCode: String,
+    body: Unknown
+}
+```
 
 ### Examples:
 ```

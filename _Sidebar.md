@@ -18,7 +18,7 @@ Nala Documentation
 * Constructing Types
   * [[Enums|Enum Types]]
   * [[Structs|Struct Types]]
-* Builtins
+* Builtin Functions
   * [[Floor]]
   * [[Http]]
   * [[Len]]

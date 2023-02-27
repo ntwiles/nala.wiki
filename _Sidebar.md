@@ -20,7 +20,7 @@ Nala Documentation
   * [[Structs|Struct Types]]
 * Builtin Functions
   * [[Floor|Floor Builtin]]
-  * [[Http]]
+  * [[Http|Http Builtin]]
   * [[Len]]
   * [[Print]]
   * [[Read]]

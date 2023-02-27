@@ -1,10 +1,13 @@
+
+### Overview
+
 Allows users to make blocking web requests. 
 
 NOTE: This feature is not yet completed.
 
 ```Func<HttpOptions, HttpResult>```
 
-### Overview
+### Parameters
 - HttpOptions:
     ```
     {
@@ -14,7 +17,7 @@ NOTE: This feature is not yet completed.
     }
     ```
 
-### Returns
+### Return Value (`HttpResult`)
 ```
 {
     statusCode: String,

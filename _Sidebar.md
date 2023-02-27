@@ -19,7 +19,7 @@ Nala Documentation
   * [[Enums|Enum Types]]
   * [[Structs|Struct Types]]
 * Builtin Functions
-  * [[Floor]]
+  * [[Floor-Builtin]]
   * [[Http]]
   * [[Len]]
   * [[Print]]

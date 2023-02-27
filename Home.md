@@ -40,3 +40,6 @@ func exampleB(): Number {
 print(exampleA());
 print(exampleB());
 ```
+
+#### Returning early
+For cases where we want to end function execution and return early, the `break` keyword is provided. 

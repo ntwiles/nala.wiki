@@ -21,7 +21,7 @@ array[2] = 2;
 ```
 
 ## Array Types
-Arrays can contain elements of only a single type. When type cannot be inferred, the type of an array can be given with the syntax `Array<ElemType>` e.g.
+Arrays are composite types and can contain elements of only a single type. When type cannot be inferred, the type of an array can be given with the syntax `Array<ElemType>` e.g.
 
 ```
 func indexOf(haystack: Array<String>, needle: String) {

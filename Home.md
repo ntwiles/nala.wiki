@@ -5,12 +5,12 @@ This wiki is meant to be an exhaustive reference for Nala's features. For a quic
 
 ## Language Overview
 
-#### Expressions in Nala
+### Expressions in Nala
 
 Everything is an expression in Nala, including "statements" like assignment operations. Some expressions resolve 
 to values of type [[Void|Void Type]] though, which cannot be assigned.
 
-##### Void and Capturing Values
+#### Void and Capturing Values
 A function returns the first non-Void value it finds in execution. Otherwise, a function always returns the result of the last expression it reaches in execution, which can be of type `Void`.
 
 A non-`Void` value is considered "captured" when it is converted to a `Void` value. This happens most commonly as a result of an assignment operation, or the value being passed as an argument to a function which returns `Void`.

@@ -10,3 +10,4 @@ func printUserData(user: User) {
    print('Name: ' + user.name);
    print('Age: ' + user.age);
 }
+```

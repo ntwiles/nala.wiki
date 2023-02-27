@@ -2,11 +2,11 @@ The builtin `http` function allows users to make blocking web requests.
 
 ### Parameters:
 - `Options`
-```
-body: Any,
-method: String, 
-url: String,
-```
+    ```
+    body: Any,
+    method: String, 
+    url: String,
+    ```
 
 ### Examples:
 ```

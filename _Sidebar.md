@@ -20,4 +20,6 @@ Nala Documentation
   * [[Enums|Enum Types]]
 * Builtins
   * [[Http]]
+  * [[Len]]
+  * [[Slice]]
 

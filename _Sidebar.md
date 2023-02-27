@@ -16,8 +16,8 @@ Nala Documentation
     * [[Array|Array Type]]
     * [[Func|Func Type]]
 * Constructing Types
-  * [[Struct||Structs]]
-  * [[Enum]]
+  * [[Structs||Struct Types]]
+  * [[Enums||Enum Types]]
 * Builtins
   * [[Http]]
 

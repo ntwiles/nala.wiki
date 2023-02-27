@@ -15,14 +15,9 @@ Nala Documentation
     * [[Object|Object Type]]
     * [[String|String Type]]
     * [[Void|Void Type]]
-  * Nested
     * [[Array|Array Type]]
     * [[Func|Func Type]]
 * Builtins
   * [[Request]]
-* Interfaces
-  * [[ICompare]]
-  * [[IEqual]]
-  * [[IPrint]]
 * Type Constructors
   * [[Enum|Enum Type Constructor]]

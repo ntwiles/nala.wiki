@@ -9,7 +9,6 @@ Nala Documentation
   * [[Variables]]
   * [[Reference/Value Types|Reference and Value Types]]
 * Primitive Types
-  * Flat
     * [[Bool|Bool Type]]
     * [[Number|Number Type]]
     * [[Object|Object Type]]

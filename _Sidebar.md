@@ -15,7 +15,9 @@ Nala Documentation
     * [[Void|Void Type]]
     * [[Array|Array Type]]
     * [[Func|Func Type]]
+* Constructing Types
+  * [[Struct||Structs]]
+  * [[Enum|Enums]]
 * Builtins
   * [[Http]]
-* Type Constructors
-  * [[Enum|Enum Type Constructor]]
+

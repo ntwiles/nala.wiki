@@ -17,29 +17,7 @@ This may seem like a strange concept, but in practice results in function defini
 
 A non-`Void` value is considered "captured" when it is converted to a `Void` value. This happens most commonly as a result of an assignment operation, or the value being passed as an argument to a function which returns `Void`.
 
-Sometimes however we will explicitly want to capture a non-Void value so that we do not return before we're ready. For those uncommon situations, the builtin `void` function has been supplied as a convenience:
-
-```
-func functionWithSideEffects(): String {
-   doSideEffects();
-   'Value we do not need';
-}
-
-// This function will return the value: 'Value we do not need'.
-func exampleA(): String {
-   functionWithSideEffects();
-   8;
-}
-
-// This function will return the value: 8.
-func exampleB(): Number {
-   void(functionWithSideEffects());
-   8;
-}
-
-print(exampleA());
-print(exampleB());
-```
+Sometimes however we will explicitly want to capture a non-Void value so that we do not return before we're ready. For those uncommon situations, the builtin [[void function|Void Builtin]] has been supplied as a convenience.
 
 #### Returning early
 For cases where we want to end function execution and return early, the `break` keyword is provided. 

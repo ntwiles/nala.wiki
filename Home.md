@@ -15,7 +15,7 @@ A function returns the first non-Void value it finds in execution. Otherwise, a 
 
 A non-`Void` value is considered "captured" when it is converted to a `Void` value. This happens most commonly as a result of an assignment operation, or the value being passed as an argument to a function which returns `Void`.
 
-Sometimes however we will explicitly want to capture a non-Void value so that we do not return before we're ready. For those uncommon situations, the `void` keyword has been supplied:
+Sometimes however we will explicitly want to capture a non-Void value so that we do not return before we're ready. For those uncommon situations, the builtin `void` function has been supplied:
 
 ```
 func functionWithSideEffects(): String {

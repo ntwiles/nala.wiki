@@ -3,7 +3,7 @@
 Round any Number value down to the nearest whole number.
 
 ### Parameters
-`number: Number`
+ - `number: Number`
 
 ### Return Value
 `Number`

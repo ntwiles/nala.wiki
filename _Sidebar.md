@@ -11,7 +11,6 @@ Nala Documentation
 * Primitive Types
     * [[Bool|Bool Type]]
     * [[Number|Number Type]]
-    * [[Object|Object Type]]
     * [[String|String Type]]
     * [[Void|Void Type]]
     * [[Array|Array Type]]

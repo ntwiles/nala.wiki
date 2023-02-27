@@ -17,7 +17,7 @@ This may seem like a strange concept, but in practice results in function defini
 
 A non-`Void` value is considered "captured" when it is converted to a `Void` value. This happens most commonly as a result of an assignment operation, or the value being passed as an argument to a function which returns `Void`.
 
-Sometimes however we will explicitly want to capture a non-Void value so that we do not return before we're ready. For those uncommon situations, the builtin [[void function|Void Builtin]] has been supplied as a convenience.
+In most cases we do not have to worry about explicitly capturing our values. Sometimes however we will want to capture a non-Void value so that we do not return before we're ready. For those uncommon situations, the builtin [[void function|Void Builtin]] has been supplied as a convenience.
 
 #### Returning early
 _Note: This is subject to change_

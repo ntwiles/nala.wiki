@@ -21,5 +21,8 @@ Nala Documentation
 * Builtins
   * [[Http]]
   * [[Len]]
+  * [[Print]]
+  * [[Read]]
+  * [[Readnum]]
   * [[Slice]]
 

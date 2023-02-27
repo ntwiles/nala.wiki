@@ -11,7 +11,7 @@ Everything is an expression in Nala, including "statements" like assignment oper
 to values of type [[Void|Void Type]] though, which cannot be assigned.
 
 #### Void and Capturing Values
-A function returns the first non-Void resolved expression it reaches in execution. Otherwise, a function always returns the result of the last expression it reaches in execution, which can be of type `Void`.
+Each line in Nala resolves to a value. A function returns the first resolved line it reaches in execution which is not `Void`. Otherwise, a function always returns the result of the last expression it reaches in execution, which can be of type `Void`.
 
 A non-`Void` value is considered "captured" when it is converted to a `Void` value. This happens most commonly as a result of an assignment operation, or the value being passed as an argument to a function which returns `Void`.
 

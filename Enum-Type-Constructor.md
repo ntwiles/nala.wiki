@@ -20,3 +20,17 @@ if (kind == FooKind::Baz) {
     ...snip...
 }
 ```
+
+### Sum Types
+Enum variants can be typed to contain data:
+
+```
+enum OptionalNumber {
+    Some(Number),
+    None
+}
+
+const maybeNumber = Some(7);
+```
+
+However, we will have to wait until pattern matching is supported to be able to access the data within these structures, so the feature is not yet very useful.

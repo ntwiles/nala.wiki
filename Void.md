@@ -1,3 +1,7 @@
+
+### Examples
+
+```
 func functionWithSideEffects(): String {
    doSideEffects();
    'Value we do not need';
@@ -17,3 +21,4 @@ func exampleB(): Number {
 
 print(exampleA());
 print(exampleB());
+```

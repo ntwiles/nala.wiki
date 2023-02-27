@@ -26,5 +26,4 @@ Nala Documentation
   * [[Read]]
   * [[Readnum]]
   * [[Slice]]
-
-
+  * [[Void]]

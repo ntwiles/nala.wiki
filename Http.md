@@ -2,8 +2,10 @@ Allows users to make blocking web requests.
 
 NOTE: This feature is not yet completed.
 
-### Parameters
-- Options:
+```Func<HttpOptions, HttpResult>```
+
+### Overview
+- HttpOptions:
     ```
     {
         body: Unknown,

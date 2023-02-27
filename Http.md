@@ -1,11 +1,11 @@
 
 ### Overview
 
+```Func<HttpOptions, HttpResult>```
+
 Allows users to make blocking web requests. 
 
 NOTE: This feature is not yet completed.
-
-```Func<HttpOptions, HttpResult>```
 
 ### Parameters
 - `options: HttpOptions`

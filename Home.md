@@ -24,7 +24,7 @@ func functionWithSideEffects(): String {
 }
 
 // This function will return the value: 'Value we do not need'.
-func exampleB(): String {
+func exampleA(): String {
    functionWithSideEffects()
    8;
 }

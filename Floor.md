@@ -8,7 +8,7 @@ Round any Number value down to the nearest whole number.
 ### Return Value
 `Number`
 
-
+### Examples
 
 ```
 const decimal = 6.7;

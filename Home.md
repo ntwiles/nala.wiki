@@ -1,4 +1,4 @@
-Welcome to the nala-rust wiki!
+Welcome to the Nala wiki!
 
 ## This Wiki
 This wiki is meant to be an exhaustive reference for Nala's features. For a quick look at how nala works, see the `examples` directory in the project repo.

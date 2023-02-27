@@ -1,7 +1,7 @@
 The builtin `http` function allows users to make blocking web requests.
 
 ### Parameters:
-- `Options`
+- Options:
     ```
     body: Any,
     method: String, 

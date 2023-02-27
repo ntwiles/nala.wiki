@@ -8,7 +8,7 @@ NOTE: This feature is not yet completed.
 ```Func<HttpOptions, HttpResult>```
 
 ### Parameters
-- HttpOptions:
+- `options: HttpOptions`
     ```
     {
         body: Unknown,

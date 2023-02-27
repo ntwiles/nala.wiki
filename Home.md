@@ -10,5 +10,24 @@ This wiki is meant to be an exhaustive reference for Nala's features. For a quic
 Everything is an expression in Nala, including "statements" like assignment operations. Some expressions resolve 
 to values of type [[Void|Void Type]] though, which cannot be assigned.
 
-A function returns the result of the first "uncaptured" expression, which is an expression which resolves to any type other than `Void`. A function always returns the result of the last expression it reaches in execution, regardless of its type. 
+##### Void and Capturing Values
+A function returns the first non-Void value it finds in execution. Otherwise, a function always returns the result of the last expression it reaches in execution, which can be of type `Void`.
+
+A non-`Void` value is considered "captured" when it is converted to a `Void` value. This happens most commonly as a result of an assignment operation, or the value being passed as an argument to a function which returns `Void`.
+
+Sometimes however we will explicitly want to "capture" a non-Void value so that we do not return before we're ready. For those uncommon situations, the `void` keyword has been supplied:
+
+```
+func functionWithSideEffects(): String {
+   doSideEffects();
+   'Value we do not need';
+}
+
+func exampleFunction(): Number {
+   void functionWithSideEffects()
+   8;
+}
+```
+
+A value is "captured" most
 

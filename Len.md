@@ -9,7 +9,7 @@ Return the number of items in the given array.
 - `array: Array<Any>`
 
 ### Return Value
-`Number`: The length of the given array. 
+`Number`
 
 
 ### Examples

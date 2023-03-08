@@ -8,6 +8,7 @@ Nala Documentation
   * [[Looping and Iteration]]
   * [[Variables]]
   * [[Reference/Value Types|Reference and Value Types]]
+  * [[Pattern Matching]]
 * Primitive Types
     * [[Array|Array Type]]
     * [[Bool|Bool Type]]

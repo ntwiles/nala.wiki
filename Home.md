@@ -10,6 +10,7 @@ This wiki is meant to be an exhaustive reference for Nala's features. For a quic
 Everything is an expression in Nala, including "statements" like assignment operations. Some expressions resolve 
 to values of type [[Void|Void Type]] though, which cannot be assigned.
 
+
 #### Void and Capturing Values
 Each line in Nala resolves to a value. A function returns the first resolved line it reaches in execution which is not `Void`. Otherwise, a function always returns the resolved value of the last line it reaches in execution, which can be of type `Void`.
 

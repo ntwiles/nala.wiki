@@ -1,4 +1,5 @@
 ### Overview
+`Func<Number, Number>`
 
 Round any Number value down to the nearest whole number.
 

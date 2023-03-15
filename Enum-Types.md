@@ -33,4 +33,4 @@ enum OptionalNumber {
 const maybeNumber = Some(7);
 ```
 
-However, we will have to wait until pattern matching is supported to be able to access the data within these structures, so the feature is not yet very useful.
+You can learn more about destructuring these enums to access the data within in the [[Pattern Matching]] article.

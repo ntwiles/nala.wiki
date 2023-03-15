@@ -1,1 +1,1 @@
-Pattern matching can be used to switch over [[enum]] variants using the `match` keyword.
+Pattern matching can be used to switch over [[enum|Enums]] variants using the `match` keyword.

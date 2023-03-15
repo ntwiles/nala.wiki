@@ -17,7 +17,7 @@ Enums can be compared for equality with the `==` operator:
 
 ```typescript
 if (kind == FooKind::Baz) {
-    ...snip...
+    // ...snip...
 }
 ```
 

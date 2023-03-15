@@ -21,7 +21,7 @@ Nala Documentation
   * [[Structs|Struct Types]]
 * Builtins
   * Types
-    * [[Option<T>]]
+    * [[Option]]
   * Functions
     * [[Floor|Floor Builtin]]
     * [[Http|Http Builtin]]

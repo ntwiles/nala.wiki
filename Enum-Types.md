@@ -25,8 +25,8 @@ if (kind == FooKind::Baz) {
 Enum variants can be typed to contain data:
 
 ```typescript
-enum OptionalNumber {
-    Some(Number),
+enum Option<T>{
+    Some(T),
     None
 }
 

@@ -19,12 +19,15 @@ Nala Documentation
 * Constructing Types
   * [[Enums|Enum Types]]
   * [[Structs|Struct Types]]
-* Builtin Functions
-  * [[Floor|Floor Builtin]]
-  * [[Http|Http Builtin]]
-  * [[Len]]
-  * [[Print]]
-  * [[Read]]
-  * [[Readnum]]
-  * [[Slice]]
-  * [[Void|Void Builtin]]
+* Builtins
+  * Types
+    * [[Option<T>]]
+  * Functions
+    * [[Floor|Floor Builtin]]
+    * [[Http|Http Builtin]]
+    * [[Len]]
+    * [[Print]]
+    * [[Read]]
+    * [[Readnum]]
+    * [[Slice]]
+    * [[Void|Void Builtin]]

@@ -4,7 +4,7 @@ Pattern matching can be used to switch over [[enum|Enum-Types]] variants using t
 const maybeMessage = Option::Some('hello world');
 
 match (maybeMessage ) {
-    Option::Some(message) => { print('Message found: " + message); } 
+    Option::Some(message) => { print('Message found: ' + message); } 
     Option::None => { print('No message.'); }
 }
 ```

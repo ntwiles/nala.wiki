@@ -8,3 +8,5 @@ match (maybeMessage ) {
     Option::None => { print('No message.'); }
 }
 ```
+
+Enum values containing data can be destructured using this syntax to access the values within.
